@@ -1,0 +1,12 @@
+services:
+  cv-detection-service:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: cv-detection-service
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./logs:/app/logs
+      - ./outputs:/app/outputs
+    restart: unless-stopped

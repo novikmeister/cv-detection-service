@@ -1,0 +1,13 @@
+ultralytics
+opencv-python
+numpy
+fastapi
+uvicorn
+python-multipart
+pydantic
+onnx
+onnxruntime
+pytest
+pyyaml
+requests
+httpx2

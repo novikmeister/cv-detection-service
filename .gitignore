@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Virtual environment
+.venv/
+
+# IDE
+.idea/
+.vscode/
+
+# Runtime outputs
+logs/
+outputs/
+notes/
+
+# Model artifacts
+models/*.pt
+models/*.onnx
+
+# Local datasets / samples
+data/samples/*
+!data/samples/.gitkeep
+
+# Environment variables
+.env
+
+# OS
+.DS_Store
+Thumbs.db

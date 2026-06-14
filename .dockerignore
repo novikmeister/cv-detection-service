@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+.git/
+.idea/
+
+outputs/
+logs/
+
+data/
+notes/
+
+README.md

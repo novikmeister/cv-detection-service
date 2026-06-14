@@ -1,0 +1,13 @@
+model:
+  backend: "onnxruntime"
+  weights: "models/yolov8n.onnx"
+  confidence_threshold: 0.25
+  iou_threshold: 0.7
+
+api:
+  title: "CV Detection Service"
+  description: "Production-like object detection API using YOLO"
+  version: "0.1.0"
+
+logging:
+  predictions_log_path: "logs/predictions.jsonl"
